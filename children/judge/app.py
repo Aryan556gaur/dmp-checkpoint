@@ -71,7 +71,15 @@ def judge_endpoint(req: JudgeRequest) -> JudgeOutput:
     mdl = _state["model"]
     temp = _state["temperature"]
 
-    enc = tok(text, return_tensors="pt", truncation=True, max_length=112, padding="max_length")
+    enc = tok(
+        text,
+        return_tensors="pt",
+        truncation=True,
+        max_length=112,
+        padding="max_length",
+        return_token_type_ids=False,
+    )
+    enc = {k: v for k, v in enc.items() if k in ("input_ids", "attention_mask")}
     with torch.no_grad():
         logits = mdl(**enc).logits[0]
         probs = torch.softmax(logits / temp, dim=-1).tolist()

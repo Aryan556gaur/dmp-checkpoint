@@ -12,9 +12,8 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential cmake && \
     rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 && \
-    pip install --no-cache-dir fastapi==0.115.6 uvicorn==0.34.0 pydantic==2.10.4 \
-    transformers==4.47.1 llama-cpp-python==0.3.6
+RUN pip install --no-cache-dir fastapi==0.115.6 uvicorn==0.34.0 pydantic==2.10.4 \
+    llama-cpp-python==0.3.6
 
 COPY schemas /app/schemas
 COPY gen/__init__.py /app/gen/__init__.py

@@ -75,7 +75,11 @@ def _infer(text: str) -> tuple[str, float]:
         )
         choice = resp["choices"][0]
         raw = choice["message"]["content"] or ""
-        lp_list = (choice.get("logprobs") or {}).get("token_logprobs") or []
+        lp_obj = choice.get("logprobs") or {}
+        if isinstance(lp_obj.get("content"), list):
+            lp_list = [x.get("logprob") for x in lp_obj["content"] if isinstance(x, dict)]
+        else:
+            lp_list = lp_obj.get("token_logprobs") or []
         valid_lp = [x for x in lp_list if isinstance(x, (int, float)) and math.isfinite(x)]
         conf = math.exp(sum(valid_lp) / len(valid_lp)) if valid_lp else 0.75
         return raw, max(0.0, min(1.0, float(conf)))

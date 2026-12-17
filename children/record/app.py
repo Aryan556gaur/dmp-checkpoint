@@ -74,8 +74,13 @@ def record_endpoint(req: RecordRequest) -> AuditRecord:
             output_scores=True,
         )
     text = tok.decode(gen.sequences[0], skip_special_tokens=True).strip()
-    scores = mdl.compute_transition_scores(gen.sequences, gen.scores, normalize_logits=True)[0]
-    valid_lp = [float(s) for s in scores if torch.isfinite(s)]
+    step_lps = [torch.log_softmax(s.float(), dim=-1) for s in gen.scores]
+    dec_ids = gen.sequences[0, 1:]
+    valid_lp = [
+        float(step_lps[i][0, int(dec_ids[i].item())].item())
+        for i in range(min(len(step_lps), dec_ids.shape[0]))
+        if int(dec_ids[i].item()) != tok.pad_token_id
+    ]
     conf = math.exp(sum(valid_lp) / len(valid_lp)) if valid_lp else 0.7
     conf = max(0.0, min(1.0, float(conf)))
 

@@ -10,7 +10,7 @@ An offline, self-hosted 3-child model swarm orchestrated via FastAPI and Docker 
 * **Child 3 · Record (`children/record`):** `google/flan-t5-small` (~80M params, ~95x smaller) fine-tuned on parent reasons with deterministic rule-citation verification.
 * **Orchestrator (`orchestrator/`):** Layer 0 regex/base64/JSON-in-JSON prefilter, registry lookup (`data/registry.json`), layered safety guardrails + confidence fallbacks to `data/human_queue.jsonl`, and Stretch Rule 9 (`NIGHT_EXPORT_BLOCK=true` blocks off-site exports after 22:00 without retraining Child 2).
 
-See [docs/architecture.md](docs/architecture.md) for the data-flow diagram.
+See [docs/architecture.md](docs/architecture.md) for the data-flow diagram and [docs/report.md](docs/report.md) for the full evaluation report.
 
 ---
 

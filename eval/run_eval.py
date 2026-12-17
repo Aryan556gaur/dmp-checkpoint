@@ -156,9 +156,10 @@ def main() -> None:
 
     sizes = {
         "parent_qwen2_5_7b_awq_mb": PARENT_SIZE_MB,
-        "child1_mb": dir_size_mb(OUT / "child1"),
-        "child2_mb": dir_size_mb(OUT / "child2_all"),
-        "child3_mb": dir_size_mb(OUT / "child3_t5"),
+        "child1_gguf_mb": dir_size_mb(OUT / "child1"),
+        "child2_agree_mb": dir_size_mb(OUT / "child2_agree"),
+        "child2_all_mb": dir_size_mb(OUT / "child2_all"),
+        "child3_t5_mb": dir_size_mb(OUT / "child3_t5"),
     }
     summaries["model_sizes_mb"] = sizes
 
