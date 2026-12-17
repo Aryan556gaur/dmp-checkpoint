@@ -137,12 +137,20 @@ def main() -> None:
                 )
             prompt_len = enc["input_ids"].shape[1]
             seqs = gen.sequences[:, prompt_len:]
-            scores = model.compute_transition_scores(gen.sequences, gen.scores, normalize_logits=True)
+            # Pure-PyTorch logprob calculation (avoids PeftModel/transformers version issues)
+            step_logprobs = [torch.log_softmax(s.float(), dim=-1) for s in gen.scores]
             for idx in range(len(batch)):
                 decoded = tok.decode(seqs[idx], skip_special_tokens=True)
                 texts.append(decoded)
-                valid_lp = [float(s) for s in scores[idx] if torch.isfinite(s)]
-                mean_lp = sum(valid_lp) / max(1, len(valid_lp))
+                tok_lps = []
+                for step, lp_mat in enumerate(step_logprobs):
+                    if step >= seqs.shape[1]:
+                        break
+                    tid = int(seqs[idx, step].item())
+                    if tid == tok.pad_token_id:
+                        break
+                    tok_lps.append(float(lp_mat[idx, tid].item()))
+                mean_lp = sum(tok_lps) / max(1, len(tok_lps))
                 confs.append(max(0.0, min(1.0, math.exp(mean_lp))))
         return texts, confs
 
