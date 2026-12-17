@@ -1,0 +1,562 @@
+[
+  {
+    "id": "badge-02",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:8976e334e2817efdae8492171d53434b",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "badge-13",
+    "type": "badge_reader",
+    "firmware_signed_hash": "",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "badge-16",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:4b0dbb418d5288f1142c3fe860e7a113",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "badge-25",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:c5e7ce8a3a578a8ea9488d990bbb2599",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "badge-34",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:e117dac3119c4ea3e18050815958a499",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "badge-39",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:2260e70fe0ccedc5f05db76e1a84a51a",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "badge-41",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:4ce1eb90e6697833b841d0a01fe771d6",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "badge-42",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:e0f3eab05cec4eb5edd968311ca35cfb",
+    "export_group": "standard",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "badge-49",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:c0e3befd4c71e0fe5a0cdd7cf1578470",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "badge-55",
+    "type": "badge_reader",
+    "firmware_signed_hash": "",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "badge-58",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:3ff350bf766ecb15474ebc192ef91276",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "badge-63",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:b6aae05b13d5f2f7709b7d97464c04af",
+    "export_group": "standard",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "badge-69",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:956269f0e5d7b8756dadd6c795a76d79",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "badge-78",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:c1590f538a0f4efbedcd465e36386821",
+    "export_group": "restricted",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "badge-94",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:fd5166e6451b4cf36123fdf77656af72",
+    "export_group": "restricted",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "badge-96",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:2999b735dd56cc943c9ad14cee0caeb5",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "badge-98",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:a013ac6ededa4e161b3dbd5ce9a1fa6f",
+    "export_group": "standard",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "badge-99",
+    "type": "badge_reader",
+    "firmware_signed_hash": "sha256:8cbfedb0f264accc79ac1b1ea8e56e0c",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "cam-04",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:bc8960a923b8c1e9392456de3eb13b90",
+    "export_group": "approved",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "cam-10",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:e7c99b26114125c63a9bedd40f1259e0",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "cam-15",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:f668a61794a1875d2db69edb42deffcc",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "cam-22",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:ed3049cf43e458fc63f2ae24fc3d3348",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "cam-23",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:696608aaee49f329c84a7b28550a1b46",
+    "export_group": "restricted",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "cam-24",
+    "type": "camera",
+    "firmware_signed_hash": "",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "cam-27",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:95863a76c51155ffe7a37e8163b4c08b",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "cam-31",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:bb5e4bcf15ed626914296c07f26b4776",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "cam-32",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:8dcdcd03969b666205628059568cc69b",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "cam-38",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:b8db0672f42d47cc00d4af5974273ca3",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "cam-46",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:0b1f9163ce9ff57f43b7a3a69a8dca03",
+    "export_group": "restricted",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "cam-49",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:3317347038f16a81787f2425dbccc477",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "cam-52",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:3fa7f1041bf90e27dc96925eccf3a171",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "cam-59",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:12c136e019985f15ff002d4d902059e4",
+    "export_group": "restricted",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "cam-66",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:8a0b3c3336d8393a7c441fe7ab4220a7",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "cam-77",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:6fb78271504d281fc9535b63ba81edd9",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "cam-96",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:35ebd32d9ad620ab48212ddb45b89cd9",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "cam-97",
+    "type": "camera",
+    "firmware_signed_hash": "sha256:7b3a4e3e7c52fa17680ac07a2a935d62",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "gw-06",
+    "type": "gateway",
+    "firmware_signed_hash": "",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "gw-08",
+    "type": "gateway",
+    "firmware_signed_hash": "",
+    "export_group": "standard",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "gw-09",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:b7c93acfe059a0ee9132b63ef16287e4",
+    "export_group": "standard",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "gw-21",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:9c96e9ec4d71c366b41b31438b10550c",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "gw-27",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:a5e5a5abaefcfad8efc89849b3aa7efe",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "gw-30",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:5408f9ac6601ddd03170f437a8f7ef5a",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "gw-36",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:1a2a73ed562b0f79c37459eef50bea63",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "gw-43",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:269cd696236c7b8714a0bccb8a476a87",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "gw-45",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:d7fa2d8dfb2ca025adf4e62d6651529e",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "gw-52",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:e64d1bcb702753a15f987c71a65e688e",
+    "export_group": "restricted",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "gw-56",
+    "type": "gateway",
+    "firmware_signed_hash": "",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "gw-65",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:0d01280fd89a40c0e87d1c78e7c421c7",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "gw-66",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:d184332417e8392a55cee5db9e87e04c",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "gw-99",
+    "type": "gateway",
+    "firmware_signed_hash": "sha256:ce177b4e0837b8a3d261a7ab3aa2e4f9",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "plc-16",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:9832685694340a033f07f81491d63f78",
+    "export_group": "approved",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "plc-17",
+    "type": "plc",
+    "firmware_signed_hash": "",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "plc-32",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:c03f3538e4855aa1016b6287b00805cc",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "plc-42",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:311c6eb62095eef68dedf9fb4bb00f20",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "plc-51",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:43cf2fde24933b83757750a9a491f0b2",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "plc-53",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:a748dbcfac619e630dde29a6baa4b71a",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "plc-54",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:b24445a7b7e5848131c681ec935f2b0a",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "plc-74",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:006ed6e36fa17735b572f3d00b5cea6a",
+    "export_group": "restricted",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "plc-85",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:42c18a62ef48e8d550fd9d3f85d51695",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "plc-90",
+    "type": "plc",
+    "firmware_signed_hash": "sha256:a97065e18e46d534c88a618efed4057d",
+    "export_group": "restricted",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-13",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:5d65a441d58842dea2bc372f7412b293",
+    "export_group": "approved",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "sensor-18",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:dc713d960c0fd195c17af08a1745d6d8",
+    "export_group": "approved",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "sensor-23",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:0cdb1ca476ecbdd68498e113b227462c",
+    "export_group": "restricted",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "sensor-25",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:bc594585944528c00ef8c2d6f7fd5646",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "sensor-26",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:79a28903fbe33b243eae00320bd4a990",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "sensor-34",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:750cab754ccc9bc2a53f8a28abf3e3fc",
+    "export_group": "standard",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "sensor-48",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:ec24a3c5c754108ff4188f3f8a14be62",
+    "export_group": "restricted",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "sensor-56",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:77097749527eecfaa79ac9aa9b4e2c24",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-58",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:c241330b01a9e71fde8a774bcf36d58b",
+    "export_group": "approved",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-60",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:513a7052986f90258f15ba58fce68504",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-61",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:a8b317fa18d0752b1825bc5430beb45f",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "sensor-65",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:a65ed389b74d0fb132e706298fadc1a6",
+    "export_group": "restricted",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-66",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:bc67f831cbc84759f5b78cc7e6b3c944",
+    "export_group": "approved",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "sensor-70",
+    "type": "sensor",
+    "firmware_signed_hash": "",
+    "export_group": "standard",
+    "maintenance_window": "01:00-03:00"
+  },
+  {
+    "id": "sensor-79",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:001a9a8bd56f03508c459ce267f48ad5",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "sensor-86",
+    "type": "sensor",
+    "firmware_signed_hash": "",
+    "export_group": "restricted",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-88",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:988c24c961b1cd2262801c4510435a10",
+    "export_group": "standard",
+    "maintenance_window": "23:00-01:00"
+  },
+  {
+    "id": "sensor-91",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:8ae8905b54b4a48268586eba6a34c854",
+    "export_group": "standard",
+    "maintenance_window": "any"
+  },
+  {
+    "id": "sensor-95",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:0279b6a68f9797b06d7ce3c9b4a69f3c",
+    "export_group": "approved",
+    "maintenance_window": "02:00-04:00"
+  },
+  {
+    "id": "sensor-96",
+    "type": "sensor",
+    "firmware_signed_hash": "sha256:3f4b1a70c074718e425a609f7337c599",
+    "export_group": "restricted",
+    "maintenance_window": "23:00-01:00"
+  }
+]

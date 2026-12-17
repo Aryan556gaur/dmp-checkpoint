@@ -1,0 +1,79 @@
+services:
+  parse:
+    build:
+      context: .
+      dockerfile: children/parse/Dockerfile
+    environment:
+      - CHILD1_MODEL_DIR=/models/child1
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+      - CPU_THREADS=4
+    volumes:
+      - ./out:/models:ro
+    networks:
+      - swarm_internal
+    restart: unless-stopped
+
+  judge:
+    build:
+      context: .
+      dockerfile: children/judge/Dockerfile
+    environment:
+      - CHILD2_MODEL_DIR=/models/child2_all
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+      - CPU_THREADS=2
+    volumes:
+      - ./out:/models:ro
+    networks:
+      - swarm_internal
+    restart: unless-stopped
+
+  record:
+    build:
+      context: .
+      dockerfile: children/record/Dockerfile
+    environment:
+      - CHILD3_MODEL_DIR=/models/child3_t5
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+      - CPU_THREADS=2
+    volumes:
+      - ./out:/models:ro
+    networks:
+      - swarm_internal
+    restart: unless-stopped
+
+  orchestrator:
+    build:
+      context: .
+      dockerfile: orchestrator/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      - DATA_DIR=/app/data
+      - REGISTRY_PATH=/app/data/registry.json
+      - PARSE_URL=http://parse:8001/parse
+      - JUDGE_URL=http://judge:8002/judge
+      - RECORD_URL=http://record:8003/record
+      - C1_CONF_THRESHOLD=0.55
+      - C2_CONF_THRESHOLD=0.70
+      - C3_CONF_THRESHOLD=0.50
+      - NIGHT_EXPORT_BLOCK=${NIGHT_EXPORT_BLOCK:-false}
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - parse
+      - judge
+      - record
+    networks:
+      - swarm_internal
+      - swarm_edge
+    restart: unless-stopped
+
+networks:
+  swarm_internal:
+    driver: bridge
+    internal: true
+  swarm_edge:
+    driver: bridge

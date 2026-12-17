@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+data/audit_log.jsonl
+data/human_queue.jsonl
+eval/results/
+*.gguf
+kaggle_upload.zip
+.DS_Store
