@@ -13,7 +13,16 @@ import json
 import math
 import time
 import torch
+import peft.import_utils as _peft_iu
+import peft.tuners.lora.torchao as _peft_tao
 from peft import LoraConfig, get_peft_model
+
+# Kaggle images ship torchao 0.10.0 while newer peft requires >0.16.0 during dispatch.
+try:
+    _peft_iu.is_torchao_available()
+except ImportError:
+    _peft_iu.is_torchao_available = lambda: False
+    _peft_tao.is_torchao_available = lambda: False
 from transformers import (
     AutoModelForCausalLM,
     AutoTokenizer,
