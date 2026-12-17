@@ -61,6 +61,10 @@ def main() -> None:
 
     use_cuda = torch.cuda.is_available()
     model = AutoModelForCausalLM.from_pretrained(BASE, torch_dtype=torch.float32)
+    if use_cuda:
+        model.config.use_cache = False
+        model.gradient_checkpointing_enable()
+        model.enable_input_require_grads()
     model = get_peft_model(
         model,
         LoraConfig(
@@ -85,11 +89,12 @@ def main() -> None:
 
     args = TrainingArguments(
         output_dir=str(OUT / "c1_tmp"),
-        per_device_train_batch_size=16,
+        per_device_train_batch_size=4,
+        gradient_accumulation_steps=4,
         num_train_epochs=3,
         learning_rate=2e-4,
         lr_scheduler_type="cosine",
-        warmup_ratio=0.05,
+        warmup_steps=20,
         fp16=use_cuda,
         logging_steps=20,
         save_strategy="no",
@@ -105,8 +110,9 @@ def main() -> None:
     trainer.train()
 
     @torch.no_grad()
-    def predict(rows: list[dict], bs: int = 16) -> tuple[list[str], list[float]]:
+    def predict(rows: list[dict], bs: int = 8) -> tuple[list[str], list[float]]:
         model.eval()
+        model.config.use_cache = True
         tok.padding_side = "left"
         texts, confs = [], []
         for i in range(0, len(rows), bs):

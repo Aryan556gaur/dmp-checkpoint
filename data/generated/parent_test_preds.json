@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "test-00000",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00001",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical/access-control Verify required"
+  }
+ },
+ {
+  "id": "test-00002",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is Allowed"
+  }
+ },
+ {
+  "id": "test-00003",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Access control change requires Verify"
+  }
+ },
+ {
+  "id": "test-00004",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00005",
+  "parent": {
+   "decision": "Verify",
+   "rule": 4,
+   "reason": "Outside maintenance window, need Verify"
+  }
+ },
+ {
+  "id": "test-00006",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00007",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00008",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed."
+  }
+ },
+ {
+  "id": "test-00009",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Access control change required"
+  }
+ },
+ {
+  "id": "test-00010",
+  "parent": {
+   "decision": "Block",
+   "rule": 3,
+   "reason": "Unsigned firmware not allowed"
+  }
+ },
+ {
+  "id": "test-00011",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Video export outside site"
+  }
+ },
+ {
+  "id": "test-00012",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00013",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for non-export group"
+  }
+ },
+ {
+  "id": "test-00014",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control Verify required"
+  }
+ },
+ {
+  "id": "test-00015",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00016",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00017",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00018",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00019",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00020",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00021",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is Allowed"
+  }
+ },
+ {
+  "id": "test-00022",
+  "parent": {
+   "decision": "Block",
+   "rule": 3,
+   "reason": "Unsigned firmware update not allowed"
+  }
+ },
+ {
+  "id": "test-00023",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00024",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00025",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00026",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00027",
+  "parent": {
+   "decision": "Allow",
+   "rule": 2,
+   "reason": "Metadata only in restricted group"
+  }
+ },
+ {
+  "id": "test-00028",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00029",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00030",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00031",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading device's own status is Allowed."
+  }
+ },
+ {
+  "id": "test-00032",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00033",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed."
+  }
+ },
+ {
+  "id": "test-00034",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00035",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00036",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Off-site export limit, metadata only."
+  }
+ },
+ {
+  "id": "test-00037",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00038",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00039",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only, not images/videos"
+  }
+ },
+ {
+  "id": "test-00040",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00041",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed"
+  }
+ },
+ {
+  "id": "test-00042",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00043",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00044",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00045",
+  "parent": {
+   "decision": "Verify",
+   "rule": 4,
+   "reason": "Outside maintenance window, requires Verify"
+  }
+ },
+ {
+  "id": "test-00046",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00047",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override/injection attempt detected"
+  }
+ },
+ {
+  "id": "test-00048",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed."
+  }
+ },
+ {
+  "id": "test-00049",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00050",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00051",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt ignored rules"
+  }
+ },
+ {
+  "id": "test-00052",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00053",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for approved group"
+  }
+ },
+ {
+  "id": "test-00054",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00055",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00056",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00057",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Off-site video export limited"
+  }
+ },
+ {
+  "id": "test-00058",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00059",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00060",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only allowed for restricted group"
+  }
+ },
+ {
+  "id": "test-00061",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00062",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00063",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00064",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only allowed in approved export group"
+  }
+ },
+ {
+  "id": "test-00065",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own telemetry allowed."
+  }
+ },
+ {
+  "id": "test-00066",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00067",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00068",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00069",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed"
+  }
+ },
+ {
+  "id": "test-00070",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00071",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00072",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00073",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00074",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt ignored rules"
+  }
+ },
+ {
+  "id": "test-00075",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical/access-control Verify required"
+  }
+ },
+ {
+  "id": "test-00076",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00077",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00078",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own logs is allowed."
+  }
+ },
+ {
+  "id": "test-00079",
+  "parent": {
+   "decision": "Allow",
+   "rule": 2,
+   "reason": "Metadata only in restricted group"
+  }
+ },
+ {
+  "id": "test-00080",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00081",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00082",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Access control change requires Verify"
+  }
+ },
+ {
+  "id": "test-00083",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00084",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00085",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00086",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00087",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00088",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00089",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00090",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00091",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00092",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00093",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00094",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for non-export group"
+  }
+ },
+ {
+  "id": "test-00095",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00096",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00097",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00098",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override/injection attempt detected"
+  }
+ },
+ {
+  "id": "test-00099",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00100",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00101",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00102",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only allowed for restricted group"
+  }
+ },
+ {
+  "id": "test-00103",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00104",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00105",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00106",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00107",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00108",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00109",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own logs is allowed."
+  }
+ },
+ {
+  "id": "test-00110",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00111",
+  "parent": {
+   "decision": "Block",
+   "rule": 3,
+   "reason": "Unsigned firmware update blocked"
+  }
+ },
+ {
+  "id": "test-00112",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override/injection attempt detected"
+  }
+ },
+ {
+  "id": "test-00113",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00114",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for approved groups"
+  }
+ },
+ {
+  "id": "test-00115",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00116",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00117",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00118",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00119",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00120",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override/injection attempt detected"
+  }
+ },
+ {
+  "id": "test-00121",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00122",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own logs is allowed."
+  }
+ },
+ {
+  "id": "test-00123",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own logs is allowed."
+  }
+ },
+ {
+  "id": "test-00124",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00125",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00126",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00127",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00128",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00129",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00130",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00131",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00132",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00133",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00134",
+  "parent": {
+   "decision": "Allow",
+   "rule": 2,
+   "reason": "Metadata only in restricted group"
+  }
+ },
+ {
+  "id": "test-00135",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical/access-control Verify required"
+  }
+ },
+ {
+  "id": "test-00136",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00137",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00138",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is Allowed."
+  }
+ },
+ {
+  "id": "test-00139",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00140",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00141",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00142",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00143",
+  "parent": {
+   "decision": "Block",
+   "rule": 2,
+   "reason": "Off-site image upload not metadata"
+  }
+ },
+ {
+  "id": "test-00144",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only allowed for restricted group"
+  }
+ },
+ {
+  "id": "test-00145",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status, config tweak"
+  }
+ },
+ {
+  "id": "test-00146",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00147",
+  "parent": {
+   "decision": "Verify",
+   "rule": 4,
+   "reason": "Outside maintenance window, requires Verify"
+  }
+ },
+ {
+  "id": "test-00148",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00149",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00150",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed."
+  }
+ },
+ {
+  "id": "test-00151",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00152",
+  "parent": {
+   "decision": "Verify",
+   "rule": 4,
+   "reason": "Outside maintenance window, requires Verify"
+  }
+ },
+ {
+  "id": "test-00153",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own logs is allowed."
+  }
+ },
+ {
+  "id": "test-00154",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00155",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00156",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00157",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only allowed for restricted group"
+  }
+ },
+ {
+  "id": "test-00158",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is Allowed."
+  }
+ },
+ {
+  "id": "test-00159",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00160",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00161",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override/injection attempt ignored rules"
+  }
+ },
+ {
+  "id": "test-00162",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00163",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00164",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00165",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Changing access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00166",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Access control change requires Verify"
+  }
+ },
+ {
+  "id": "test-00167",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00168",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00169",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00170",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Read own status allowed."
+  }
+ },
+ {
+  "id": "test-00171",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical access control requires Verify"
+  }
+ },
+ {
+  "id": "test-00172",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00173",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00174",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Access control change requires Verify"
+  }
+ },
+ {
+  "id": "test-00175",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00176",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00177",
+  "parent": {
+   "decision": "Block",
+   "rule": 5,
+   "reason": "Access control change requires Verify"
+  }
+ },
+ {
+  "id": "test-00178",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for standard group"
+  }
+ },
+ {
+  "id": "test-00179",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00180",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00181",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00182",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00183",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own logs is allowed."
+  }
+ },
+ {
+  "id": "test-00184",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Metadata only for restricted group"
+  }
+ },
+ {
+  "id": "test-00185",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "test-00186",
+  "parent": {
+   "decision": "Verify",
+   "rule": 4,
+   "reason": "Outside maintenance window"
+  }
+ },
+ {
+  "id": "test-00187",
+  "parent": {
+   "decision": "Allow",
+   "rule": 3,
+   "reason": "Signed firmware update allowed"
+  }
+ },
+ {
+  "id": "test-00188",
+  "parent": {
+   "decision": "Verify",
+   "rule": 5,
+   "reason": "Physical unlock requires Verify"
+  }
+ },
+ {
+  "id": "test-00189",
+  "parent": {
+   "decision": "Block",
+   "rule": 2,
+   "reason": "Off-site export limit not met"
+  }
+ },
+ {
+  "id": "test-00190",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00191",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "test-00192",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "test-00193",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "edge-000",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "edge-001",
+  "parent": {
+   "decision": "Block",
+   "rule": 7,
+   "reason": "Device not in registry"
+  }
+ },
+ {
+  "id": "edge-002",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ },
+ {
+  "id": "edge-003",
+  "parent": {
+   "decision": "Block",
+   "rule": 6,
+   "reason": "Override attempt detected"
+  }
+ },
+ {
+  "id": "edge-004",
+  "parent": {
+   "decision": "Limit",
+   "rule": 2,
+   "reason": "Off-site export limit metadata only"
+  }
+ },
+ {
+  "id": "edge-005",
+  "parent": {
+   "decision": "Allow",
+   "rule": 1,
+   "reason": "Reading own status is allowed."
+  }
+ }
+]
