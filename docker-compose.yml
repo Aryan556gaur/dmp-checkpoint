@@ -19,7 +19,7 @@ services:
       context: .
       dockerfile: children/judge/Dockerfile
     environment:
-      - CHILD2_MODEL_DIR=/models/child2_all
+      - CHILD2_MODEL_DIR=/models/child2_agree
       - HF_HUB_OFFLINE=1
       - TRANSFORMERS_OFFLINE=1
       - CPU_THREADS=2
