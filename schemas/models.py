@@ -57,6 +57,10 @@ class DecideRequest(BaseModel):
         default="guardrailed",
         description="'guardrailed' applies hard safety rules + stretch rules; 'pure_model' lets Child 2 decide directly.",
     )
+    night_export_block: Optional[bool] = Field(
+        default=None,
+        description="Optional per-request override for Stretch Rule 9 (block exports at or after 22:00).",
+    )
 
 
 class ParseRequest(BaseModel):

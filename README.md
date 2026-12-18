@@ -56,9 +56,12 @@ All child services run on an `internal: true` Docker bridge network (`swarm_inte
 
 ```bash
 docker compose up --build -d
+# Open the live interactive Recruiter Demo UI (100% offline):
+open http://127.0.0.1:8000
+
 curl -s http://127.0.0.1:8000/decide \
   -H "Content-Type: application/json" \
-  -d '{"text": "cam-01 ka status batao", "timestamp": "12:00"}'
+  -d '{"text": "badge-02 ka status batao", "timestamp": "12:00"}'
 ```
 
 Test Stretch Rule 9 without retraining Child 2:

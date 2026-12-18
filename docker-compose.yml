@@ -60,8 +60,10 @@ services:
       - C2_CONF_THRESHOLD=0.70
       - C3_CONF_THRESHOLD=0.50
       - NIGHT_EXPORT_BLOCK=${NIGHT_EXPORT_BLOCK:-false}
+      - EVAL_RESULTS_DIR=/app/eval/results
     volumes:
       - ./data:/app/data
+      - ./eval/results:/app/eval/results:ro
     depends_on:
       - parse
       - judge

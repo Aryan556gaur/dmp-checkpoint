@@ -151,8 +151,17 @@ def test_orchestrator_end_to_end_guardrails_and_fallbacks(tmp_path: Path, monkey
     assert r6["decision"] == "Verify"
     assert r6["rule_number"] == 5
 
-    # 7. Stretch Rule 9: block export after 22:00 without retraining Child 2
-    monkeypatch.setattr(orch_app, "NIGHT_EXPORT_BLOCK", True)
-    r7 = client.post("/decide", json={"text": f"export telemetry from {known['id']}", "timestamp": "22:30"}).json()
+    # 7. Stretch Rule 9: block export after 22:00 without retraining Child 2 (via env or request toggle)
+    r7_off = client.post("/decide", json={"text": f"export telemetry from {known['id']}", "timestamp": "22:30", "night_export_block": False}).json()
+    assert r7_off["rule_number"] != 9
+
+    r7 = client.post("/decide", json={"text": f"export telemetry from {known['id']}", "timestamp": "22:30", "night_export_block": True}).json()
     assert r7["decision"] == "Block"
     assert r7["rule_number"] == 9
+
+    # 8. Recruiter Live Demo UI & supporting inspection endpoints
+    ui_resp = client.get("/")
+    assert ui_resp.status_code == 200
+    assert "DMP Governance Checkpoint" in ui_resp.text
+    assert len(client.get("/devices?limit=5").json()) == 5
+    assert len(client.get("/audit-log?limit=5").json()) >= 1

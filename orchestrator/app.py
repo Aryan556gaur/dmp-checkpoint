@@ -1,6 +1,7 @@
 """DMP Checkpoint Orchestrator: chains Child 1 (Parse), Child 2 (Judge), Child 3 (Record)."""
 from __future__ import annotations
 
+import json
 import os
 import time
 import uuid
@@ -9,11 +10,13 @@ from typing import Any, Callable, Optional
 
 import httpx
 from fastapi import FastAPI
+from fastapi.responses import HTMLResponse
 
 from gen.common import RULES, load_registry, parse_hhmm
 from orchestrator.fallback import append_jsonl, read_tail
 from orchestrator.hard_rules import evaluate_policy_decision
 from orchestrator.prefilter import detect_injection
+from orchestrator.ui import DEMO_HTML
 from schemas.models import (
     AuditRecord,
     ChildLatenciesMs,
@@ -62,6 +65,11 @@ def _default_post(url: str, payload: dict[str, Any]) -> dict[str, Any]:
 post_json: Callable[[str, dict[str, Any]], dict[str, Any]] = _default_post
 
 
+@app.get("/", response_class=HTMLResponse)
+def demo_ui() -> HTMLResponse:
+    return HTMLResponse(DEMO_HTML)
+
+
 @app.get("/health")
 def health() -> dict[str, Any]:
     return {
@@ -76,6 +84,27 @@ def health() -> dict[str, Any]:
 @app.get("/human-queue")
 def human_queue(limit: int = 50) -> list[dict[str, Any]]:
     return read_tail(HUMAN_QUEUE_PATH, limit=limit)
+
+
+@app.get("/audit-log")
+def audit_log(limit: int = 50) -> list[dict[str, Any]]:
+    return read_tail(AUDIT_LOG_PATH, limit=limit)
+
+
+@app.get("/devices")
+def devices(limit: int = 20) -> list[dict[str, Any]]:
+    return [d.model_dump() for d in list(get_registry().values())[:limit]]
+
+
+@app.get("/eval-summary")
+def eval_summary() -> dict[str, Any]:
+    eval_dir = Path(os.environ.get("EVAL_RESULTS_DIR", "eval/results"))
+    summary_p = eval_dir / "summary.json"
+    latency_p = eval_dir / "latency.json"
+    return {
+        "summary": json.loads(summary_p.read_text(encoding="utf-8")) if summary_p.exists() else None,
+        "latency": json.loads(latency_p.read_text(encoding="utf-8")) if latency_p.exists() else None,
+    }
 
 
 @app.post("/decide", response_model=DecideResponse)
@@ -141,6 +170,7 @@ def decide(req: DecideRequest) -> DecideResponse:
     t_judge = (time.perf_counter() - t2) * 1000.0
 
     # Combine Child 1 + Child 2 + layered hard guardrails + thresholds
+    night_block = req.night_export_block if req.night_export_block is not None else NIGHT_EXPORT_BLOCK
     outcome = evaluate_policy_decision(
         raw_text=req.text,
         mode=req.mode,
@@ -152,7 +182,7 @@ def decide(req: DecideRequest) -> DecideResponse:
         timestamp=ts_norm,
         c1_threshold=C1_THRESHOLD,
         c2_threshold=C2_THRESHOLD,
-        night_export_block=NIGHT_EXPORT_BLOCK,
+        night_export_block=night_block,
     )
 
     # Child 3: Record audit JSON citing rule number
